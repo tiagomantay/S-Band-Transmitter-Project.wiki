@@ -25,5 +25,5 @@ channel.
 
 ***
 
-![](https://uploaddeimagens.com.br/imagens/circuito-png--15)
+![NF ](https://uploaddeimagens.com.br/imagens/circuito-png--15)
 
