@@ -1,15 +1,15 @@
-Welcome to the S-Band-Transmitter-Project wiki!
+### Welcome to the S-Band-Transmitter-Project wiki!
 
-All available PCB schematic, layouts and gerber files was generated on Kicad.
+### All available PCB schematic, layouts and gerber files was generated on Kicad.
 
 
-DESIGNING OF A S-BAND HOMODINE TRANSMITER FOR NANO-SATELLITES APPLICATIONS
+## DESIGNING OF A S-BAND HOMODINE TRANSMITER FOR NANO-SATELLITES APPLICATIONS
+
 Undergradute Final Work
+
 Graduation on Computing Engineer
-Federal University of Santa Maria
-Technology Center
+
 AUTHOR: TIAGO MANTAY
-ADVISOR: RENATO MACHADO
 
 Place and Data of Presentation: Santa Maria, December 15 th , 2016
 
@@ -23,4 +23,7 @@ band, with unrestricted commercially available components. Printed circuit board
 developed for individual component validation, together form a complete transmitter
 channel.
 
+***
+
 ![](https://uploaddeimagens.com.br/imagens/circuito-png--15)
+
